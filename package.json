@@ -1,0 +1,13 @@
+{
+  "name": "ia4c-cockpit",
+  "version": "1.0.0",
+  "description": "Cockpit de pilotage des chantiers de la taskforce IA4C — AI Builders",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sql.js": "^1.13.0"
+  }
+}

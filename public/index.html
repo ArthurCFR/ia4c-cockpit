@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IA4C · Cockpit de pilotage</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">IA4C</div>
+      <div>
+        <h1>Cockpit de pilotage</h1>
+        <p class="sous-titre">Taskforce IA pour les Consultants · AI Builders</p>
+      </div>
+    </div>
+    <div id="stats-globales" class="stats"></div>
+  </header>
+
+  <nav class="tabs">
+    <div class="tabs-vues">
+      <button data-vue="cockpit" class="tab actif">Cockpit</button>
+      <button data-vue="kanban" class="tab">Kanban</button>
+      <button data-vue="jalons" class="tab">Jalons</button>
+    </div>
+    <div class="tabs-actions">
+      <button id="btn-nouvelle-tache" class="btn btn-secondaire">+ Tâche</button>
+      <button id="btn-nouveau-jalon" class="btn btn-secondaire">+ Jalon</button>
+      <button id="btn-nouveau-chantier" class="btn btn-primaire">+ Chantier</button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="vue-cockpit" class="vue"></section>
+    <section id="vue-kanban" class="vue cachee"></section>
+    <section id="vue-jalons" class="vue cachee"></section>
+  </main>
+
+  <footer class="pied">
+    IA4C Cockpit · données persistées côté serveur ·
+    <code>/api/digest</code> disponible pour les routines (update quotidien, notifications)
+  </footer>
+
+  <div id="modal-fond" class="cachee">
+    <div id="modal-boite" role="dialog" aria-modal="true"></div>
+  </div>
+  <div id="toast" class="cachee"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
