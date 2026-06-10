@@ -179,6 +179,7 @@ function rendreKanban() {
 
   conteneur.innerHTML = `
     <div class="filtres">
+      <button id="btn-retour-haut" class="btn btn-discret" title="Revenir en haut">↑ Haut</button>
       <span class="lib">Filtres :</span>
       <select id="filtre-chantier">
         <option value="">Tous les chantiers</option>${optsChantiers}
@@ -199,6 +200,7 @@ function rendreKanban() {
       }).join('')}
     </div>`;
 
+  $('#btn-retour-haut').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   $('#filtre-chantier').addEventListener('change', (e) => { filtres.chantier = e.target.value; rendreKanban(); });
   $('#filtre-personne').addEventListener('change', (e) => { filtres.personne = e.target.value; rendreKanban(); });
   const reset = $('#btn-reset-filtres');
